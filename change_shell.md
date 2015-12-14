@@ -1,9 +1,11 @@
 # ログインシェルをzshに変更する
 Linux MintもCentOSもインストール直後はbashなので、zshに変更する。
 
-## <a id="check_installed"></a>インストールされているか確認
-既にzshがインストールされているか確認する。面倒ならとりあえず[インストール](#install)を試みるでもいいと思う。  
+## インストールされているか確認
+既にzshがインストールされているか確認する。面倒ならとりあえず[インストール](#user-content-zshをインストールする)を試みるでもいいと思う。  
 確認方法はOSによって異なるので注意。
+* [Linux Mintの場合](#user-content-linux_mintの場合)
+* [CentOSの場合](#user-content-centosの場合)
 
 ### Linux Mintの場合
 CentOSなら`chsh`コマンドでインストールされているシェルの一覧が見られるが、Ubuntu系の`chsh`は見れないようなので、`/etc/shells`を見てみる。
@@ -42,7 +44,7 @@ $ cat /etc/shells
 ```
 これでもいける。
 
-## <a id="install"></a>zshをインストールする
+## zshをインストールする
 パッケージマネージャでインストールする。
 
 Linux Mint
@@ -57,9 +59,9 @@ $ sudo yum install zsh
 
 ## ログインシェルを変更する
 シェルの変更は、Linux MintもCentOSも同じ。  
-念のために[インストールされたパスを確認](#check_installed)しておく。
+念のために[インストールされたパスを確認](#user-content-インストールされているか確認)しておく。
 ```sh
-$ chsh -s /usr/bin/zsh    # 例
+$ chsh -s /usr/bin/zsh    # 例：/usr/bin/zshにインストールされている場合
 ```
 ログインしなおして、変更されていることを確認する。
 
