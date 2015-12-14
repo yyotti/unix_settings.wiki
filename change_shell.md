@@ -4,7 +4,7 @@ Linux MintもCentOSもインストール直後はbashなので、zshに変更す
 ## インストールされているか確認
 既にzshがインストールされているか確認する。面倒ならとりあえず[インストール](#user-content-zshをインストールする)を試みるでもいいと思う。  
 確認方法はOSによって異なるので注意。
-* [Linux Mintの場合](#user-content-linux_mintの場合)
+* [Linux Mintの場合](#user-content-linux-mintの場合)
 * [CentOSの場合](#user-content-centosの場合)
 
 ### Linux Mintの場合
