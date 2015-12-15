@@ -16,10 +16,10 @@ UbuntuでもLinux Mintと同じ方法でいけるとは思うが、確認はし�
   * [パッケージマネージャでインストールする](install_tmux#user-content-パッケージマネージャでインストールする)
   * [ソースからビルドする](install_tmux#user-content-ソースからビルドする)
   * [xselをインストールする](install_tmux#user-content-xselをインストールする)
-1. [Powerlineをインストールする]()
-  * [必要なものをインストールする]()
-  * [pipでインストールする]()
-  * [半手動でインストールする]()
+1. [Powerlineをインストールする](install_powerline)
+  * [必要なものをインストールする](install_powerline#user-content-必要なものをインストールする)
+  * [pipでインストールする](install_powerline#user-content-pipでインストールする)
+  * [半手動でインストールする](install_powerline#user-content-半手動でインストールする)
 1. [Vimをインストールする]()
 
 <!-- vim:set ts=8 sts=2 sw=2 tw=0 wrap expandtab: -->
