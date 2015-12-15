@@ -10,7 +10,7 @@ UbuntuでもLinux Mintと同じ方法でいけるとは思うが、確認はし�
   * [パッケージマネージャでインストールする](install_git#user-content-パッケージマネージャでインストールする)
   * [ソースからビルドする](install_git#user-content-ソースからビルドする)
 1. [ドットファイルをインストールする](install_dotfiles)
-  * [rcmをインストールする](install_dotfiles#user-content-rcmをインストールする)
+  * [rcmをインストールする](install_dotfiles#user-content-rcm1をインストールする)
   * [シンボリックリンクを生成する](install_dotfiles#シンボリックリンクを生成する)
 1. [tmuxをインストールする]()
   * [パッケージマネージャでインストールする]()
