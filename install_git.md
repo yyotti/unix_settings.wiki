@@ -40,12 +40,12 @@ $ sudo yum install \
 デフォルトでは`/usr`にインストールされる（？）ようだが、何となく嫌だったので`/usr/local`にした。  
 デフォルトのままでいいなら、以下のコマンドの`prefix=/usr/local`の部分を無しで実行する。
 ```sh
-cd /tmp
-wget https://github.com/git/git/archive/master.zip
-unzip master.zip
-cd git-master
-make prefix=/usr/local
-sudo make prefix=/usr/local install
+$ cd /tmp
+$ wget https://github.com/git/git/archive/master.zip
+$ unzip master.zip
+$ cd git-master
+$ make prefix=/usr/local
+$ sudo make prefix=/usr/local install
 ```
 
 <!-- vim:set ts=8 sts=2 sw=2 tw=0 wrap expandtab: -->
