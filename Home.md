@@ -12,7 +12,7 @@ UbuntuでもLinux Mintと同じ方法でいけるとは思うが、確認はし�
 1. [ドットファイルをインストールする](install_dotfiles)
   * [rcmをインストールする](install_dotfiles#user-content-rcm1をインストールする)
   * [シンボリックリンクを生成する](install_dotfiles#シンボリックリンクを生成する)
-1. [tmuxをインストールする](imstall_tmux)
+1. [tmuxをインストールする](install_tmux)
   * [パッケージマネージャでインストールする](install_tmux#user-content-パッケージマネジャでインストールする)
   * [ソースからビルドする](install_tmux#user-content-ソースからビルドする)
   * [xselをインストールする(Option)](install_tmux#user-content-xselをインストールするOption)
