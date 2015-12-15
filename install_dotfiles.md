@@ -52,11 +52,11 @@ $ rcdn
 
 * * *
 
-<a id="rcm">[1]</a>ドットファイル管理ツール https://github.com/thoughtbot/rcm
+<a name="rcm">[1]</a>ドットファイル管理ツール https://github.com/thoughtbot/rcm
 
-<a id="warn1">[2]</a>初回実行時に普通に`rcup -v`だけやると、~/.dotfiles/rcrcみたいなファイルが勝手に作られてしまううえに、それへのシンボリックリンクが~/.rcrcとして作られる。面倒。
+<a name="warn1">[2]</a>初回実行時に普通に`rcup -v`だけやると、~/.dotfiles/rcrcみたいなファイルが勝手に作られてしまううえに、それへのシンボリックリンクが~/.rcrcとして作られる。面倒。
 
 
-<a id="warn2">[3]</a>~/.rcrcもgithub管理下に置いている場合、`rcdn`でドットファイルをアンインストールすると~/.rcrcも削除されるので、初回実行時と同じ状態になる。なので、もう1度ドットファイルをインストールしたい場合、`rcup -v`ではなく`env RCRC=… rcup -v`の方で実行しなければならない。
+<a name="warn2">[3]</a>~/.rcrcもgithub管理下に置いている場合、`rcdn`でドットファイルをアンインストールすると~/.rcrcも削除されるので、初回実行時と同じ状態になる。なので、もう1度ドットファイルをインストールしたい場合、`rcup -v`ではなく`env RCRC=… rcup -v`の方で実行しなければならない。
 
 <!-- vim:set ts=8 sts=2 sw=2 tw=0 wrap expandtab: -->
