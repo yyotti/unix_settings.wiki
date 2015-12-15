@@ -20,6 +20,6 @@ UbuntuでもLinux Mintと同じ方法でいけるとは思うが、確認はし�
   * [必要なものをインストールする](install_powerline#user-content-必要なものをインストールする)
   * [pipでインストールする](install_powerline#user-content-pipでインストールする)
   * [半手動でインストールする](install_powerline#user-content-半手動でインストールする)
-1. [Vimをインストールする]()
+1. [Vimをインストールする](install_vim)
 
 <!-- vim:set ts=8 sts=2 sw=2 tw=0 wrap expandtab: -->
