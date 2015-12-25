@@ -132,44 +132,12 @@ $ make
 $ sudo make install
 ```
 
-### Kaoriya-Vimのファイルをコピーする
-Kaoriya-VimのWindows用アーカイブをダウンロードしてきて、必要なファイルをコピーする。
+### 起動・プラグインインストール
+Vimを起動すれば全てのプラグインが全自動でインストールされる。ただし、先にNeoBundleとvimprocをインストールしておけば、初回起動時から非同期にプラグインをインストールしてくれるので速いかもしれない。
+ * [NeoBundle](http://github.com/Shougo/neobundle.vim)
+ * [vimproc](http://github.com/Shougo/vimproc.vim)
 
-`/usr/local`にVimをインストールした場合は下記のようになる。パスを変更した場合は適宜変更すること。  
-また、現時点ではKaoriya-Vimは7.4系なので`vim74-kaoriya-win32`となっているが、7.5系になったら変わるはずなのでその点にも注意。
-```sh
-$ cd /tmp
-$ wget -O vim-kaoriya.zip http://files.kaoriya.net/goto/vim74w32
-$ unzip vim-kaoriya.zip
-$ sudo mv /usr/local/share/vim/vim74 /usr/local/share/vim/vim74.bak
-$ sudo mv \
-  vim74-kaoriya-win32/switches \
-  vim74-kaoriya-win32/origdoc \
-  vim74-kaoriya-win32/vim74 \
-  vim74-kaoriya-win32/plugins \
-  vim74-kaoriya-win32/gvimrc \
-  vim74-kaoriya-win32/vimrc \
-  /usr/local/share/vim/
-$ sudo ln -s /usr/local/share/vim/switches/catalog/utf-8.vim /usr/local/share/vim/switches/enabled/utf-8.vim
-```
-
-### NeoBundleとVimprocをインストール
-あらかじめ、この2つのプラグインだけは手動でインストールしておく。  
-Vimprocは無くても問題はない（Vim起動時にインストールされる）が、非同期に実行してくれるので入れておくのが吉。
-
-NeoBundleはシェルスクリプトを実行することでインストールできる。
-```sh
-$ curl https://raw.githubusercontent.com/Shougo/neobundle.vim/master/bin/install.sh | sh
-```
-
-VimprocはVimのプラグインディレクトリにcloneしてきて、ビルドする。
-```sh
-$ cd $HOME/.vim/bundle
-$ git clone https://github.com/Shougo/vimproc.vim.git
-$ cd vimproc.vim
-$ make
-```
-
-あとはVimを起動すれば他のプラグインがインストールされる。念のためインストール完了後に一度Vimを再起動しておく。
+先にインストールしておく場合、NeoBundleは`git clone`するだけでよいが、vimprocはビルドする必要があることに注意。手順はvimprocのページで確認する。  
+また、`~/.cache/neobundle/`内にcloneすること。(`vimrc`内でそのように定義している)
 
 <!-- vim:set ts=8 sts=2 sw=2 tw=0 wrap expandtab: -->
