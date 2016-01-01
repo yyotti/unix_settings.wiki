@@ -21,5 +21,6 @@ UbuntuでもLinux Mintと同じ方法でいけるとは思うが、確認はし�
   * [pipでインストールする](install_powerline#user-content-pipでインストールする)
   * [半手動でインストールする](install_powerline#user-content-半手動でインストールする)
 1. [Vimをインストールする](install_vim)
+  * [Google IME SKKサーバをインストールする（オプション）](install_google_ime_skk)
 
 <!-- vim:set ts=8 sts=2 sw=2 tw=0 wrap expandtab: -->
